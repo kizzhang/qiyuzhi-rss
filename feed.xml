@@ -9,6 +9,10 @@
     <itunes:image href="https://image.xyzcdn.net/Fv_t3UK84dhcxjV5ynWGR861bNrV.jpg" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology" />
+    <itunes:owner>
+      <itunes:name>智毓</itunes:name>
+      <itunes:email>zzhang.kiz.1997@gmail.com</itunes:email>
+    </itunes:owner>
     <atom:link rel="self" href="https://kizzhang.github.io/qiyuzhi-rss/feed.xml" type="application/rss+xml" />
     <item>
       <title>11.一期聊透FDE！企业AI落地做什么，怎么做，谁来做？</title>
