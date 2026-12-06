@@ -1,5 +1,7 @@
 # 奇遇志 RSS
 
+小红书等平台可以填写这个公开订阅地址：[奇遇志 RSS](https://kizzhang.github.io/qiyuzhi-rss/feed.xml)。[查看最近一次自动更新](https://github.com/kizzhang/qiyuzhi-rss/actions/workflows/publish.yml)。
+
 你照常在小宇宙上传节目。Apple 目录收录单集后，生成器会把它写入 `feed.xml`，保留单集原来的 GUID、发布时间、简介和完整音频地址。节目音频由小宇宙提供，封面、主播名和节目短简介保存在 `generate.py` 里。
 
 ## 在自己的 GitHub 账号上线

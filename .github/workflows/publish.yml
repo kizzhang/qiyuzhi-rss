@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
-      contents: read
+      contents: write
       pages: read
     steps:
       - uses: actions/checkout@v4
@@ -35,6 +35,14 @@ jobs:
           FEED_URL: ${{ steps.pages.outputs.base_url }}/feed.xml
           PODCAST_OWNER_EMAIL: ${{ vars.PODCAST_OWNER_EMAIL }}
         run: python generate.py --output public/feed.xml
+      - name: Record feed changes
+        run: |
+          cp public/feed.xml feed.xml
+          git add feed.xml
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh published podcast feed'
+            git push origin HEAD:main
+          fi
       - uses: actions/upload-pages-artifact@v4
         with:
           path: public
